@@ -1,13 +1,19 @@
 {
-  "name": "ejsdir",
+  "name": "ejs-templating",
   "version": "1.0.0",
-  "description": "",
+  "description": "Server-side templating practice with Express and EJS: home, roll-dice, and Instagram profile pages with includes, conditionals, and loops.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "Hilal",
+  "keywords": [
+    "express",
+    "ejs",
+    "templating",
+    "nodejs",
+    "learning"
+  ],
+  "author": "Muhammad Hilal",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
