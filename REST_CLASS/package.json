@@ -1,13 +1,20 @@
 {
-  "name": "rest_class",
+  "name": "restful-posts-app",
   "version": "1.0.0",
-  "description": "",
+  "description": "RESTful posts CRUD app built with Express and EJS, using method-override, uuid post IDs, and in-memory storage.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
-  "keywords": [],
-  "author": "M.Hilal",
+  "keywords": [
+    "express",
+    "ejs",
+    "rest",
+    "crud",
+    "nodejs",
+    "learning"
+  ],
+  "author": "Muhammad Hilal",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {

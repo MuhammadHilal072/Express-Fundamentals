@@ -1,13 +1,19 @@
 {
-  "name": "middlewares",
+  "name": "express-middlewares",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Express middleware practice: custom middleware, token check, ExpressError class, centralized error handling, and a 404 handler.",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "express",
+    "middleware",
+    "error-handling",
+    "nodejs",
+    "learning"
+  ],
+  "author": "Muhammad Hilal",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {

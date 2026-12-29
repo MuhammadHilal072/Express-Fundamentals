@@ -1,14 +1,21 @@
 {
-  "name": "expressdir",
+  "name": "express-basics",
   "version": "1.0.0",
-  "description": "",
-  "license": "ISC",
-  "author": "Hilal",
-  "type": "commonjs",
+  "description": "Express.js basics practice: server setup, responses, routing, path parameters, and query strings (examples kept as commented notes).",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
+  "keywords": [
+    "express",
+    "nodejs",
+    "routing",
+    "backend",
+    "learning"
+  ],
+  "author": "Muhammad Hilal",
+  "license": "ISC",
+  "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
   }
